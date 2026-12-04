@@ -66,11 +66,18 @@ You are trapped inside **Sector 09**, a pitch-dark abandoned concrete bunker and
    ```bash
    cp .env.example .env
    ```
-3. Build the debug APK using the Gradle wrapper:
+3. Build the debug or release APK using the Gradle wrapper:
    ```bash
    ./gradlew assembleDebug
+   ./gradlew assembleRelease
    ```
    Or open the root folder directly in **Android Studio** and click **Run**.
+
+### Release APK & GitHub Releases
+
+- Every push to `main`/`master` via GitHub Actions builds and uploads both `hollow-ape-debug-apk` and `hollow-ape-release-apk` artifacts.
+- Pushing a version tag (e.g., `git tag v1.0.0 && git push origin v1.0.0`) automatically creates a **GitHub Release** with the signed `app-release.apk` attached.
+- Optionally add `KEYSTORE_BASE64`, `STORE_PASSWORD`, and `KEY_PASSWORD` under **Settings → Secrets and variables → Actions** to sign releases with your own upload key.
 
 ---
 
