@@ -1,0 +1,6 @@
+{
+  "name": "Hollow Ape",
+  "description": "A 3D first-person survival horror game featuring a Gorilla-Tag-inspired creature stalking you through a pitch-dark forest compound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

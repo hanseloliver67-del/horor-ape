@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Hollow Ape</string>
+    <string name="game_subtitle">SECTOR 09 // CONTAINMENT BREACH</string>
+    <string name="enter_sector">ENTER SECTOR 09</string>
+    <string name="difficulty_stalker">STALKER</string>
+    <string name="difficulty_nightmare">NIGHTMARE</string>
+    <string name="paused_title">SIGNAL PAUSED</string>
+    <string name="resume_game">RESUME</string>
+    <string name="restart_game">RESTART RUN</string>
+    <string name="main_menu">MAIN MENU</string>
+    <string name="you_died_title">MAULED TO DEATH</string>
+    <string name="escaped_title">SECTOR ESCAPED</string>
+    <string name="try_again">TRY AGAIN</string>
+</resources>
